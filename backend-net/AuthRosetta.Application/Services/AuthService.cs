@@ -3,7 +3,6 @@ using AuthRosetta.Application.Interfaces;
 using AuthRosetta.Application.Validation;
 using AuthRosetta.Domain.Entities.Identity;
 using Microsoft.Extensions.Logging;
-using System.Reflection.Metadata;
 
 namespace AuthRosetta.Application.Services;
 
